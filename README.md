@@ -9,7 +9,7 @@ ClawDeck is a kanban-style dashboard for managing AI agents powered by [OpenClaw
 ## Get Started
 
 **Option 1: Use the hosted platform**  
-Sign up at [clawdeck.io](https://clawdeck.io) — free to start, we handle hosting.
+Sign up at [clawdecked]— free to start, we handle hosting.
 
 **Option 2: Self-host**  
 Clone this repo and run your own instance. See [Self-Hosting](#self-hosting) below.
